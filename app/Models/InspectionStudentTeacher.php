@@ -12,6 +12,6 @@ class InspectionStudentTeacher extends Model
     public $timestamps = false;
 
     protected $fillable = [
-        'inspection_id', 'type', 'boys_cnt', 'girl_cnt', 'transgender_cnt'
+        'inspection_id', 'type', 'male_cnt', 'female_cnt', 'transgender_cnt'
     ];
 }
